@@ -1,0 +1,33 @@
+# Roger D. Newman-Norlund
+
+**Cognitive neuroscientist working at the intersection of brain imaging, machine learning, and rehabilitation.** I build clinical ML end to end: segmentation and prediction models, the imaging pipelines that feed them, and the interactive tools that make the results legible to clinicians and researchers.
+
+Research Associate Professor at the University of South Carolina, where I direct the USC **Aging Brain Cohort (ABC) Study** and am a core investigator at the **SC Alzheimer's Disease Research Center**. PhD, Dartmouth (Cognitive Neuroscience); postdoc, Donders Institute.
+
+🌐 **[rnorlund.github.io](https://rnorlund.github.io)** (full portfolio, publications, blog) · 📫 rnorlund@mailbox.sc.edu
+
+---
+
+### 🧠 Medical imaging & neuro-ML
+
+- **Brain-metastasis segmentation: MICCAI BraTS 2025 / 2026 (METS).** nnU-Net autosegmentation pipeline over **1,296 multi-modal MRI cases** (T1, T1c, T2, FLAIR), 4-label tumor sub-regions (NETC / SNFH / ET / RC). Patient-grouped cross-validation to prevent leakage on longitudinal cases; the central challenge is highly multifocal disease (up to ~69 small metastases per case). Challenge-aligned **lesion-wise Dice ≈ 0.73 (enhancing tumor) / 0.77 (tumor core)** on held-out validation. Config-selectable label schemes make the pipeline disease-agnostic (mets + glioma).
+
+- **Longitudinal lesion-expansion prediction in chronic stroke: ARC / POLAR** (OpenNeuro `ds004884`). Built the full analysis: fixed-topology peri-lesional sampling of perfusion (CBF) and naming-task fMRI around each lesion, mixed-effects modeling of subsequent growth across imaging sessions, and a 3D shape-morph viewer of every subject's lesion trajectory over time. *(IRB-restricted cohort; findings in prep, code private.)*
+
+- **Aging Brain Cohort multi-omics: ABC (USC).** Analysis pipeline over **570 participants** integrating DNA methylation, SNP genotyping, and deep behavioral/clinical phenotyping: EWAS, Horvath methylation-age clocks, brain-age vs. cognition, PLINK QC and polygenic scores.
+
+- **Aphasia subtyping with LLMs.** Perturb a vision-language model's weights to simulate anterior vs. posterior aphasia subtypes, as a computational model of how language breaks down.
+
+### 🔬 Interactive imaging tools (in the browser, no install)
+
+- **[brainWhiz](https://rnorlund.github.io/brainWhiz/)** 🧠: multi-atlas "exploding-brain" viewer. 16 bundled atlases (JHU, AAL, Harvard-Oxford, …), drag-and-drop NIfTI / GIFTI / tractography, and it builds a cortical surface straight from a T1 with no Python. Publication-ready 3D figures in the browser.
+- **molWhiz**: an original small-molecule visualizer sharing brainWhiz's rendering engine.
+- **[tessala](https://rnorlund.github.io/tessala/)**: Escher-style tessellation studio (81 isohedral tile types) with an AI-fill workflow.
+
+### ⚙️ ...and I ship production ML products, not just notebooks
+
+To keep the research honest about deployment, I also run a few consumer ML products end to end: a **live iOS app** ([Card Cameo](https://apps.apple.com/us/app/card-cameo/id6771605438)) doing on-device image recognition with Apple Vision, and a nightly **market-signal system** ([mtg-buy-signal](https://github.com/rnorlund/mtg-buy-signal)) validated on a sealed 15-year hold-out, serving real users across three deployed sites. Notebook to App Store, by myself.
+
+### 🧰 Tooling
+
+`Python` · `PyTorch` · `nnU-Net / MONAI` · `scikit-learn` · `nibabel / FSL / FreeSurfer` · `polars / pandas / pyarrow` · `Swift + Vision` · `JS / TypeScript / three.js` · `C++` · `Cloudflare · Fly.io · Supabase · Docker`
