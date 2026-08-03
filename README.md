@@ -21,7 +21,7 @@ Research Associate Professor at the University of South Carolina, where I direct
 ### 🔬 Interactive imaging tools (in the browser, no install)
 
 - **[brainWhiz](https://rnorlund.github.io/brainWhiz/)** 🧠: multi-atlas "exploding-brain" viewer. 16 bundled atlases (JHU, AAL, Harvard-Oxford, …), drag-and-drop NIfTI / GIFTI / tractography, and it builds a cortical surface straight from a T1 with no Python. Publication-ready 3D figures in the browser.
-- **molWhiz**: an original small-molecule visualizer sharing brainWhiz's rendering engine.
+- **[molWhiz](https://rnorlund.github.io/molWhiz/)**: an original in-browser small-molecule visualizer (name to 3D, PDB active sites, color-by-data) sharing brainWhiz's rendering engine.
 - **[tessala](https://rnorlund.github.io/tessala/)**: Escher-style tessellation studio (81 isohedral tile types) with an AI-fill workflow.
 
 ### ⚙️ ...and I ship production ML products, not just notebooks
